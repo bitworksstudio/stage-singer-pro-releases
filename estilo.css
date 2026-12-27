@@ -56,6 +56,7 @@ figcaption { color: var(--suave); font-size: .9375rem; margin-top: .75rem; }
   font-weight: 600;
   text-decoration: none;
 }
+.baixar { display: flex; flex-wrap: wrap; gap: .75rem; }
 .abertura .botao:hover { background: #74303d; }
 li { margin-bottom: .5rem; }
 ul { padding-left: 1.25rem; }
