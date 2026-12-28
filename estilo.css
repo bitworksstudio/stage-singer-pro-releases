@@ -56,6 +56,15 @@ figcaption { color: var(--suave); font-size: .9375rem; margin-top: .75rem; }
   font-weight: 600;
   text-decoration: none;
 }
+.destaque {
+  margin-top: 3rem;
+  padding: 2rem;
+  border-radius: 8px;
+  background: var(--marfim);
+}
+.destaque > * { max-width: 44rem; }
+.destaque h2 { margin-top: 0; font-size: 1.75rem; }
+.destaque > :last-child { margin-bottom: 0; }
 .baixar { display: flex; flex-wrap: wrap; gap: .75rem; }
 .abertura .botao:hover { background: #74303d; }
 li { margin-bottom: .5rem; }
