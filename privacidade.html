@@ -27,14 +27,21 @@
       <li>o e-mail e o identificador da conta Google;</li>
       <li>a data em que a conta foi criada;</li>
       <li>um código para cada aparelho conectado e a data da última confirmação do Pro;</li>
-      <li>um cadastro dos aparelhos em que o Pro foi usado: um código aleatório, criado só para
-      isso, o sistema (Windows, Linux ou Android), a versão do aplicativo e as datas do primeiro
+      <li>um cadastro dos aparelhos em que o Pro foi usado: um código que identifica o
+      equipamento, o sistema (Windows, Linux ou Android), a versão do aplicativo e as datas do primeiro
       e do último uso;</li>
       <li>os horários em que o Pro foi usado em cada aparelho, por 60 dias;</li>
       <li>as ocorrências de uso simultâneo da conta;</li>
       <li>o e-mail e o prazo da cortesia, quando houver. O e-mail de quem ganha uma cortesia é
       cadastrado por nós antes mesmo do primeiro login.</li>
     </ul>
+    <p>O código do equipamento é calculado no próprio aparelho, para ele ser reconhecido mesmo se
+    você reinstalar o aplicativo. No Windows, vem do modelo e dos números de série do computador
+    e da placa-mãe; no Linux, do modelo e do endereço da placa de rede. Se eles faltarem, vem da
+    placa de rede ou do identificador do sistema. No Android, vem do identificador que o sistema
+    dá a cada aplicativo. O aplicativo embaralha esses dados com uma função sem volta (SHA-256) e
+    envia só o resultado: não recebemos os números originais. Isso só acontece com quem entra na
+    conta para liberar o Pro.</p>
     <p>Usamos esses dados somente para saber se a conta tem o Pro e se ele está em uso em mais
     aparelhos do que o <strong>contrato de licença</strong> permite. Os horários não dizem quais
     músicas ou recursos foram usados. Sem internet, eles ficam no aparelho e são enviados quando
